@@ -171,9 +171,9 @@ philippine-business-digital-adoption/
 
 Open [`dashboard/index.html`](dashboard/index.html) in a browser. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
 
-![Dashboard overview](dashboard/preview_overview.png)
+![Dashboard overview](Visualizations/Charts/preview_overview.png)
 
-![Dashboard regions tab](dashboard/preview_regions.png)
+![Dashboard regions tab](Visualizations/Charts/preview_regions.png)
 
 The numbers are built into the page. If the data or calculations change, the dashboard does not update by itself.
 
