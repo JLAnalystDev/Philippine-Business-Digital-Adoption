@@ -21,7 +21,7 @@ You can also download the repository and double-click `dashboard/index.html`. It
 
 The goal was to answer a research question with defensible evidence, not to rank regions for the sake of it. Every finding is a **description of survey figures, not proof of cause**, and the project says so wherever it matters.
 
-![Regional gaps in internet access narrowed sharply; gaps in employee use barely changed](visualizations/charts/20_headline_gap_change.png)
+![Regional gaps in internet access narrowed sharply; gaps in employee use barely changed](Visualizations/Charts/20_headline_gap_change.png)
 
 ---
 
