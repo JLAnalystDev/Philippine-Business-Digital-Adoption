@@ -25,9 +25,19 @@ The goal was to answer a research question with defensible evidence, not to rank
 
 ---
 
+## 📄 Reports
+
+| Report | What it covers |
+|---|---|
+| [Final Report](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Reports/Final_Report.md) | Findings, method, sensitivity checks and limitations |
+| [Recommendations](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Reports/Recommendations.md) | Seven evidence-based recommendations |
+
+---
+
 ## Table of contents
 
 - [Live dashboard](#-live-dashboard)
+- [Reports](#-reports)
 
 1. [Project overview](#project-overview)
 2. [Research question](#research-question)
@@ -41,6 +51,7 @@ The goal was to answer a research question with defensible evidence, not to rank
 10. [How to run the project](#how-to-run-the-project)
 11. [Limitations](#limitations)
 12. [Data attribution](#data-attribution)
+13. [License](#license)
 
 ---
 
@@ -69,10 +80,10 @@ The project takes a raw PSA table through cleaning, exploration, analysis, SQL, 
 | Topic | Information Society Use |
 | Table | *Summary of Core ICT Indicators for Establishments Under Information Economy: Philippines by Geolocation, Industry Description, Data Items and Year* |
 | Survey years | 2010, 2013, 2015, 2017, 2019, 2021 (unevenly spaced) |
-| Raw file | `data/raw/psa_dataset.csv`: 285 rows × 188 columns, semicolon-delimited, wide format (31 indicators × 6 years) |
+| Raw file | [`Data/Raw/3F4BSIC0.csv`](Data/Raw/3F4BSIC0.csv): 285 rows × 188 columns, semicolon-delimited, wide format (31 indicators × 6 years) |
 | Geography | Philippines (national), 17 regions, and Negros Island Region (2015 only) |
 | Industries | 15 labels in a hierarchy: Information economy, ICT sector, Content and media sector, and their sub-industries. *ICT-enabled services* appears in 2021 only |
-| Cleaned file | `data/processed/cleaned_dataset.csv`: 1,710 rows × 45 columns, one row per region × industry × year |
+| Cleaned file | [`Data/Processed/cleaned_dataset.csv.xlsx`](Data/Processed/cleaned_dataset.csv.xlsx): an Excel workbook whose first sheet holds the cleaned table, 1,710 rows × 45 columns, one row per region × industry × year |
 
 **Two kinds of measure are used throughout:**
 
@@ -81,7 +92,7 @@ The project takes a raw PSA table through cleaning, exploration, analysis, SQL, 
 | Internet access (breadth) | Share of **establishments** with internet access |
 | Employee use (depth) | Share of **employees** routinely using a computer with internet |
 
-Computer ownership is also analysed. All 31 indicators are described in `data/processed/data_dictionary.csv`.
+Computer ownership is also analysed. All 31 indicators are described in [`Data/Processed/data_dictionary.csv`](Data/Processed/data_dictionary.csv).
 
 > **Assumptions about the data file.** The file does not define the markers `..` and `s`. This project reads `..` as "not available" and `s` as "suppressed", and reads the `pct_*` columns as shares of establishments (or of employees for the two employee columns). Please confirm these against the footnotes on the OpenSTAT table page.
 
@@ -98,62 +109,54 @@ Computer ownership is also analysed. All 31 indicators are described in `data/pr
 ## Project structure
 
 ```
-philippine-business-digital-adoption/
+Philippine-Business-Digital-Adoption/
 ├── README.md
-├── requirements.txt
-├── .gitignore
+├── LICENSE
+├── Requirements.txt
 │
-├── data/
-│   ├── raw/
-│   │   └── psa_dataset.csv                  original PSA download, never edited
-│   ├── processed/
-│   │   ├── cleaned_dataset.csv              approved cleaned dataset (used by everything else)
-│   │   ├── data_dictionary.csv              meaning and unit of every column
-│   │   ├── missing_value_report.csv         missing and suppressed values by indicator, region, industry, year
-│   │   ├── data_quality_flags.csv           records flagged during cleaning
-│   │   ├── phase1_cleaning_report.md        what was found and changed during cleaning
-│   │   └── phase1_cleaning_script.py        reproduces the cleaned dataset from the raw file
-│   └── external/                            empty, reserved for outside data
+├── Data/
+│   ├── Raw/
+│   │   └── 3F4BSIC0.csv                     original PSA download, never edited
+│   └── Processed/
+│       ├── cleaned_dataset.csv.xlsx         cleaned dataset (Excel workbook, first sheet)
+│       ├── data_dictionary.csv              meaning and unit of every column
+│       ├── missing_value_report.csv         missing and suppressed values
+│       ├── data_quality_flags.csv           records flagged during cleaning
+│       └── phase1_cleaning_report.md        what was found and changed during cleaning
 │
-├── notebooks/
-│   ├── 01_data_exploration.ipynb            structure, coverage, distributions, limitations
-│   ├── 02_data_cleaning.ipynb               the cleaning steps, verified against the cleaned file
-│   ├── 03_exploratory_data_analysis.ipynb   regions, industries, trends, spread (charts 01–14)
-│   └── 04_business_analysis.ipynb           KPIs, who lags, gap change, industry mix (charts 15–19)
+├── Notebook/
+│   ├── Data_Exploration.ipynb               01: structure, coverage, distributions
+│   ├── Jupyter Data_Cleaning.ipynb          02: the cleaning steps, checked against the cleaned data
+│   ├── Exploratory_data_analysis.ipynb      03: regions, industries, trends, spread
+│   └── Business_analysis.ipynb              04: KPIs, who lags, gap change, industry mix
 │
-├── sql/
+├── SQL/
 │   ├── 01_schema.sql                        table, adjustable thresholds and analysis views
 │   ├── 02_data_quality_checks.sql           9 pass/fail checks on the data
 │   ├── 03_analysis_queries.sql              9 business queries
-│   ├── run_sql.py                           builds the SQLite database and saves each result
-│   └── results/                             one CSV per query
+│   └── run_sql.py                           builds the SQLite database and saves each result
 │
 ├── src/
 │   ├── __init__.py
 │   ├── data_loader.py                       load, validate and describe the dataset
-│   └── analysis.py                          rankings, KPIs, trends, gaps and the Phase 5 analyses
+│   └── analysis.py                          rankings, KPIs, trends, gaps and further analyses
 │
-├── visualizations/
-│   ├── make_headline_chart.py               redraws the chart at the top of this README
-│   └── charts/                              20 exported PNG charts
+├── Visualizations/
+│   └── Charts/                              selected PNG charts and dashboard screenshots
 │
 ├── dashboard/
-│   ├── index.html                           interactive dashboard (open in a browser)
-│   ├── preview_overview.png                 screenshots used in this README
-│   └── preview_regions.png
+│   └── index.html                           interactive dashboard (open in a browser)
 │
-└── reports/
-    ├── final_report.md                      findings, method, sensitivity checks, limitations
-    └── recommendations.md                   seven evidence-based recommendations
+└── Reports/
+    ├── Final_Report.md                      findings, method, sensitivity checks, limitations
+    └── Recommendations.md                   seven evidence-based recommendations
 ```
-
-`data/processed/` also holds the cleaning script and its documentation because the cleaning step produces them. `data/processed/ict_adoption.db` is created when you run the SQL step and is not tracked by git.
 
 ## Methodology
 
-1. **Inspect and clean.** The raw table was read as text, reshaped from wide to tidy form, and its hierarchical labels turned into explicit columns. `..` and `s` became blanks, never zeros. No record was deleted, imputed, capped or rounded, and every one of the 53,010 raw values was traced to the cleaned file. Details are in [`data/processed/phase1_cleaning_report.md`](data/processed/phase1_cleaning_report.md) and `notebooks/02_data_cleaning.ipynb`.
-2. **Explore.** Coverage, missing values, group sizes and distributions were examined before any conclusion was drawn (`notebooks/01_…`, `03_…`).
-3. **Analyse.** Regions are measured by their overall *information economy* total, industries by the national rows of the detailed industries. The analysis rules below are analyst choices, set as parameters at the top of `notebooks/04_business_analysis.ipynb`, in `sql/01_schema.sql` and in `src/analysis.py`:
+1. **Inspect and clean.** The raw table was read as text, reshaped from wide to tidy form, and its hierarchical labels turned into explicit columns. `..` and `s` became blanks, never zeros. No record was deleted, imputed, capped or rounded, and every one of the 53,010 raw values was traced to the cleaned file. Details are in the [cleaning report](Data/Processed/phase1_cleaning_report.md) and the [data cleaning notebook](Notebook/Jupyter%20Data_Cleaning.ipynb).
+2. **Explore.** Coverage, missing values, group sizes and distributions were examined before any conclusion was drawn ([data exploration](Notebook/Data_Exploration.ipynb), [exploratory analysis](Notebook/Exploratory_data_analysis.ipynb)).
+3. **Analyse.** Regions are measured by their overall *information economy* total, industries by the national rows of the detailed industries. The analysis rules below are analyst choices, set as parameters in the [business analysis notebook](Notebook/Business_analysis.ipynb), [`SQL/01_schema.sql`](SQL/01_schema.sql) and [`src/analysis.py`](src/analysis.py):
 
    | Rule | Value |
    |---|---|
@@ -165,11 +168,11 @@ philippine-business-digital-adoption/
 
    Other methods used: industry-mix comparison (observed employee use against what a region's industries would predict) and a split of the national change into "within-industry" and "industry-mix" parts.
 4. **Cross-check.** The same results were calculated three ways: in the notebook, in SQL and in `src/`. They agree (see [How to run](#how-to-run-the-project)).
-5. **Report.** Findings, sensitivity to other thresholds, and limitations are in `reports/`.
+5. **Report.** Findings, sensitivity to other thresholds, and limitations are in the [final report](Reports/Final_Report.md) and [recommendations](Reports/Recommendations.md).
 
 ## Dashboard preview
 
-Open [`dashboard/index.html`](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/) in a browser. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
+Open the [live dashboard](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/), or open [`dashboard/index.html`](dashboard/index.html) from a downloaded copy. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
 
 ![Dashboard overview](Visualizations/Charts/preview_overview.png)
 
@@ -179,7 +182,7 @@ The numbers are built into the page. If the data or calculations change, the das
 
 ## Key findings
 
-*Information economy only. Full detail, tables and charts are in [`reports/final_report.md`](reports/final_report.md).*
+*Information economy only. Full detail, tables and charts are in [`Reports/Final_Report.md`](Reports/Final_Report.md). Suggested next steps are in [`Reports/Recommendations.md`](Reports/Recommendations.md).*
 
 **National picture**
 
@@ -205,53 +208,86 @@ The numbers are built into the page. If the data or calculations change, the das
 - Part of the **fall in employee use between 2019 and 2021** (−6.0 points) is explained by industry mix: ICT manufacturing, a low-use industry, grew from 41.5% to 56.6% of employees while its own rate barely changed. The data does not say why.
 - About 48 information economy establishments still lacked internet access in 2021, roughly 31 of them in computer and equipment repair.
 
-![Change in each region's gap, 2010 to 2021](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Visualizations/Charts/06_industry_establishments_2021.png)
+![Change in each region's gap, 2010 to 2021](Visualizations/Charts/16_regional_gap_change.png)
 
 These are descriptive results. They show where gaps are, not why they exist.
 
 ## How to run the project
 
-**Requirements:** Python 3.11 or newer (tested on Python 3.12). The libraries are listed in [`requirements.txt`](requirements.txt).
+**Requirements:** Python 3.11 or newer. The libraries are listed in [`Requirements.txt`](Requirements.txt); `openpyxl` is also needed to read the cleaned Excel file.
+
+All commands are run from the project folder.
+
+### 1. Install the libraries
 
 ```bash
-# 1. Create an environment and install the libraries
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r Requirements.txt openpyxl
 pip install jupyterlab             # only needed to open the notebooks
 ```
 
-All commands below are run from the project folder.
+### 2. Prepare the data (once)
+
+The code reads CSV files from `data/processed/` and `data/raw/`. Save the script below as `prepare_data.py` in the project folder, then run `python prepare_data.py`. It creates those working copies and leaves the original files unchanged.
+
+```python
+from pathlib import Path
+import shutil
+import pandas as pd
+
+Path("data/processed").mkdir(parents=True, exist_ok=True)
+Path("data/raw").mkdir(parents=True, exist_ok=True)
+
+pd.read_excel("Data/Processed/cleaned_dataset.csv.xlsx", sheet_name=0).to_csv(
+    "data/processed/cleaned_dataset.csv", index=False)
+
+if not Path("data/processed/data_dictionary.csv").exists():
+    shutil.copy("Data/Processed/data_dictionary.csv", "data/processed/")
+
+shutil.copy("Data/Raw/3F4BSIC0.csv", "data/raw/psa_dataset.csv")
+```
+
+### 3. Run the SQL checks and queries
 
 ```bash
-# 2. (Optional) rebuild the cleaned dataset from the raw file
-python data/processed/phase1_cleaning_script.py
+python SQL/run_sql.py
+```
 
-# 3. Build the SQLite database and run the SQL checks and queries (standard library only)
-python sql/run_sql.py              # creates data/processed/ict_adoption.db and refreshes sql/results/*.csv
+This builds `data/processed/ict_adoption.db`, runs the 9 data checks and 9 business queries, and saves the results to `SQL/results/`.
 
-# 4. Use the reusable Python modules
-python - <<'EOF'
+### 4. Use the Python modules
+
+```python
 from src import data_loader, analysis
+
 df = data_loader.load_dataset(validate=True)
 print(analysis.kpi_summary(df, 2021).round(1))
 print(analysis.lowest_regions(df, "internet", 2021, n=3).round(1))
-EOF
-
-# 5. Open the notebooks (run 01 to 04 in order, from the notebooks/ folder)
-jupyter lab notebooks/
 ```
 
-**Dashboard:** double-click `dashboard/index.html`.
+### 5. Open the notebooks
 
-**Notes**
+```bash
+jupyter lab Notebook/
+```
 
-- Every notebook reads only files in `data/` (notebook 02 also reads the raw file and the Phase 1 report). Notebooks 03 and 04 write their charts to `visualizations/charts/`.
-- The notebook outputs saved in this repository were produced without Jupyter in the build environment. Use **Restart & Run All** once to refresh them on your own machine.
-- `python visualizations/make_headline_chart.py` redraws the headline chart at the top of this README (chart 20) from the project data.
-- Steps 2 and 3 are deterministic: they reproduce the files stored in this repository.
+Suggested order: `Data_Exploration`, `Jupyter Data_Cleaning`, `Exploratory_data_analysis`, `Business_analysis`. Use **Restart & Run All** to refresh the saved outputs. The last two also export charts to `visualizations/charts/`.
 
-**What was tested.** On a fresh copy of the project (Python 3.12, pandas 3.0.6): the cleaning script reproduces `cleaned_dataset.csv` exactly; the SQL step passes all 9 data checks and regenerates all 13 result files identically; the `src/` modules load and validate the data; all four notebooks run without errors; and the dashboard opens in Chromium with no errors and makes no internet requests. Other Python or library versions, and other browsers, were not tested.
+### 6. Open the dashboard
+
+Double-click `dashboard/index.html`. No setup is needed.
+
+### What was tested
+
+On a scratch copy on Linux (Python 3.13.18, pandas 3.0.5, openpyxl 3.1.5):
+
+- The preparation script produced a table identical to the CSV used for the analysis (1,710 rows × 45 columns).
+- The SQL step ran, passed its data checks and produced 13 result files.
+- The `src/` example above ran.
+- The code cells of `Exploratory_data_analysis` and `Business_analysis` ran without errors (executed outside Jupyter).
+
+The `Data_Exploration` and `Jupyter Data_Cleaning` notebooks were not re-run in this test. Windows and macOS were not tested.
 
 ## Limitations
 
@@ -269,3 +305,7 @@ jupyter lab notebooks/
 ## Data attribution
 
 Source data: **Philippine Statistics Authority (PSA)**, OpenSTAT, *Core ICT Indicators for Establishments* (Information Society Use), survey years 2010–2021. The data belongs to the PSA. This project is an independent analysis and is not endorsed by or affiliated with the PSA. Check the PSA and OpenSTAT terms of use before redistributing the data.
+
+## License
+
+The project is released under the [MIT License](LICENSE), © 2026 James Loyd P. Tapdasan. The PSA source data is not covered by this license.
