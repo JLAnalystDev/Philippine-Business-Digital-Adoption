@@ -6,7 +6,28 @@ An end-to-end data analyst project built on official Philippine Statistics Autho
 
 ---
 
+## 📊 Live Dashboard
+
+> [!IMPORTANT]
+> **To open the dashboard:** copy the link below and paste it into Chrome.
+
+```
+https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/
+```
+
+Or click here: [Open the Digital Adoption Dashboard](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/)
+
+You can also download the repository and double-click `dashboard/index.html`. It works offline.
+
+The goal was to answer a research question with defensible evidence, not to rank regions for the sake of it. Every finding is a **description of survey figures, not proof of cause**, and the project says so wherever it matters.
+
+![Regional gaps in internet access narrowed sharply; gaps in employee use barely changed](visualizations/charts/20_headline_gap_change.png)
+
+---
+
 ## Table of contents
+
+- [Live dashboard](#-live-dashboard)
 
 1. [Project overview](#project-overview)
 2. [Research question](#research-question)
@@ -113,7 +134,8 @@ philippine-business-digital-adoption/
 │   └── analysis.py                          rankings, KPIs, trends, gaps and the Phase 5 analyses
 │
 ├── visualizations/
-│   └── charts/                              19 exported PNG charts
+│   ├── make_headline_chart.py               redraws the chart at the top of this README
+│   └── charts/                              20 exported PNG charts
 │
 ├── dashboard/
 │   ├── index.html                           interactive dashboard (open in a browser)
@@ -226,6 +248,7 @@ jupyter lab notebooks/
 
 - Every notebook reads only files in `data/` (notebook 02 also reads the raw file and the Phase 1 report). Notebooks 03 and 04 write their charts to `visualizations/charts/`.
 - The notebook outputs saved in this repository were produced without Jupyter in the build environment. Use **Restart & Run All** once to refresh them on your own machine.
+- `python visualizations/make_headline_chart.py` redraws the headline chart at the top of this README (chart 20) from the project data.
 - Steps 2 and 3 are deterministic: they reproduce the files stored in this repository.
 
 **What was tested.** On a fresh copy of the project (Python 3.12, pandas 3.0.6): the cleaning script reproduces `cleaned_dataset.csv` exactly; the SQL step passes all 9 data checks and regenerates all 13 result files identically; the `src/` modules load and validate the data; all four notebooks run without errors; and the dashboard opens in Chromium with no errors and makes no internet requests. Other Python or library versions, and other browsers, were not tested.
