@@ -205,7 +205,7 @@ The numbers are built into the page. If the data or calculations change, the das
 - Part of the **fall in employee use between 2019 and 2021** (−6.0 points) is explained by industry mix: ICT manufacturing, a low-use industry, grew from 41.5% to 56.6% of employees while its own rate barely changed. The data does not say why.
 - About 48 information economy establishments still lacked internet access in 2021, roughly 31 of them in computer and equipment repair.
 
-![Change in each region's gap, 2010 to 2021](visualizations/charts/16_regional_gap_change.png)
+![Change in each region's gap, 2010 to 2021](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Visualizations/Charts/06_industry_establishments_2021.png)
 
 These are descriptive results. They show where gaps are, not why they exist.
 
