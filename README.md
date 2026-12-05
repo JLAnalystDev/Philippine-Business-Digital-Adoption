@@ -6,18 +6,12 @@ An end-to-end data analyst project built on official Philippine Statistics Autho
 
 ---
 
-## 📊 Live Dashboard
+## 📊 Dashboard
+
+[**Digital Adoption Dashboard**](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Dashboard/Dashboard%20.html)
 
 > [!IMPORTANT]
-> **To open the dashboard:** copy the link below and paste it into Chrome.
-
-```
-https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/
-```
-
-Or click here: [Open the Digital Adoption Dashboard](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/)
-
-You can also download the repository and double-click `dashboard/index.html`. It works offline.
+> **To view it:** open the link above, click **Download raw file** (the download icon at the top right of the file), then open the downloaded file in Chrome. The GitHub page itself shows only the code. The dashboard works offline.
 
 The goal was to answer a research question with defensible evidence, not to rank regions for the sake of it. Every finding is a **description of survey figures, not proof of cause**, and the project says so wherever it matters.
 
@@ -36,7 +30,7 @@ The goal was to answer a research question with defensible evidence, not to rank
 
 ## Table of contents
 
-- [Live dashboard](#-live-dashboard)
+- [Dashboard](#-dashboard)
 - [Reports](#-reports)
 
 1. [Project overview](#project-overview)
@@ -144,8 +138,8 @@ Philippine-Business-Digital-Adoption/
 ├── Visualizations/
 │   └── Charts/                              selected PNG charts and dashboard screenshots
 │
-├── dashboard/
-│   └── index.html                           interactive dashboard (open in a browser)
+├── Dashboard/
+│   └── Dashboard .html                      interactive dashboard (open in a browser)
 │
 └── Reports/
     ├── Final_Report.md                      findings, method, sensitivity checks, limitations
@@ -172,7 +166,7 @@ Philippine-Business-Digital-Adoption/
 
 ## Dashboard preview
 
-Open the [live dashboard](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/), or open [`dashboard/index.html`](dashboard/index.html) from a downloaded copy. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
+Download the [dashboard file](https://github.com/JLAnalystDev/Philippine-Business-Digital-Adoption/blob/main/Dashboard/Dashboard%20.html) and open it in a browser. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
 
 ![Dashboard overview](Visualizations/Charts/preview_overview.png)
 
@@ -276,7 +270,7 @@ Suggested order: `Data_Exploration`, `Jupyter Data_Cleaning`, `Exploratory_data_
 
 ### 6. Open the dashboard
 
-Double-click `dashboard/index.html`. No setup is needed.
+Double-click `Dashboard/Dashboard .html`. No setup is needed.
 
 ### What was tested
 
