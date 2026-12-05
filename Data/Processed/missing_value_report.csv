@@ -1,0 +1,391 @@
+dimension,key,year,n_values,n_suppressed,n_not_available,n_cells,pct_missing
+indicator,number_of_employees,2010,199,1,85,285,30.2
+indicator,number_of_employees,2013,149,49,87,285,47.7
+indicator,number_of_employees,2015,156,56,73,285,45.3
+indicator,number_of_employees,2017,142,56,87,285,50.2
+indicator,number_of_employees,2019,178,32,75,285,37.5
+indicator,number_of_employees,2021,168,55,62,285,41.1
+indicator,number_of_establishments,2010,199,1,85,285,30.2
+indicator,number_of_establishments,2013,149,49,87,285,47.7
+indicator,number_of_establishments,2015,156,56,73,285,45.3
+indicator,number_of_establishments,2017,142,56,87,285,50.2
+indicator,number_of_establishments,2019,178,32,75,285,37.5
+indicator,number_of_establishments,2021,168,55,62,285,41.1
+indicator,pct_emp_using_computer,2010,199,1,85,285,30.2
+indicator,pct_emp_using_computer,2013,149,49,87,285,47.7
+indicator,pct_emp_using_computer,2015,156,56,73,285,45.3
+indicator,pct_emp_using_computer,2017,142,56,87,285,50.2
+indicator,pct_emp_using_computer,2019,178,32,75,285,37.5
+indicator,pct_emp_using_computer,2021,168,55,62,285,41.1
+indicator,pct_emp_using_computer_internet,2010,199,1,85,285,30.2
+indicator,pct_emp_using_computer_internet,2013,149,49,87,285,47.7
+indicator,pct_emp_using_computer_internet,2015,156,56,73,285,45.3
+indicator,pct_emp_using_computer_internet,2017,142,56,87,285,50.2
+indicator,pct_emp_using_computer_internet,2019,178,32,75,285,37.5
+indicator,pct_emp_using_computer_internet,2021,168,55,62,285,41.1
+indicator,pct_estab_computers_comm_equipment,2010,199,1,85,285,30.2
+indicator,pct_estab_computers_comm_equipment,2013,149,49,87,285,47.7
+indicator,pct_estab_computers_comm_equipment,2015,156,56,73,285,45.3
+indicator,pct_estab_computers_comm_equipment,2017,142,56,87,285,50.2
+indicator,pct_estab_computers_comm_equipment,2019,178,32,75,285,37.5
+indicator,pct_estab_computers_comm_equipment,2021,168,55,62,285,41.1
+indicator,pct_estab_ecommerce_internet,2010,199,1,85,285,30.2
+indicator,pct_estab_ecommerce_internet,2013,149,49,87,285,47.7
+indicator,pct_estab_ecommerce_internet,2015,156,56,73,285,45.3
+indicator,pct_estab_ecommerce_internet,2017,142,56,87,285,50.2
+indicator,pct_estab_ecommerce_internet,2019,178,32,75,285,37.5
+indicator,pct_estab_ecommerce_internet,2021,168,55,62,285,41.1
+indicator,pct_estab_extranet,2010,199,1,85,285,30.2
+indicator,pct_estab_extranet,2013,149,49,87,285,47.7
+indicator,pct_estab_extranet,2015,156,56,73,285,45.3
+indicator,pct_estab_extranet,2017,142,56,87,285,50.2
+indicator,pct_estab_extranet,2019,178,32,75,285,37.5
+indicator,pct_estab_extranet,2021,168,55,62,285,41.1
+indicator,pct_estab_internet_access,2010,199,1,85,285,30.2
+indicator,pct_estab_internet_access,2013,149,49,87,285,47.7
+indicator,pct_estab_internet_access,2015,156,56,73,285,45.3
+indicator,pct_estab_internet_access,2017,142,56,87,285,50.2
+indicator,pct_estab_internet_access,2019,178,32,75,285,37.5
+indicator,pct_estab_internet_access,2021,168,55,62,285,41.1
+indicator,pct_estab_intranet,2010,199,1,85,285,30.2
+indicator,pct_estab_intranet,2013,149,49,87,285,47.7
+indicator,pct_estab_intranet,2015,156,56,73,285,45.3
+indicator,pct_estab_intranet,2017,142,56,87,285,50.2
+indicator,pct_estab_intranet,2019,178,32,75,285,37.5
+indicator,pct_estab_intranet,2021,168,55,62,285,41.1
+indicator,pct_estab_mobile_transactions,2010,199,1,85,285,30.2
+indicator,pct_estab_mobile_transactions,2013,149,49,87,285,47.7
+indicator,pct_estab_mobile_transactions,2015,156,56,73,285,45.3
+indicator,pct_estab_mobile_transactions,2017,142,56,87,285,50.2
+indicator,pct_estab_mobile_transactions,2019,178,32,75,285,37.5
+indicator,pct_estab_mobile_transactions,2021,168,55,62,285,41.1
+indicator,pct_estab_social_media,2010,0,0,285,285,100.0
+indicator,pct_estab_social_media,2013,0,0,285,285,100.0
+indicator,pct_estab_social_media,2015,0,0,285,285,100.0
+indicator,pct_estab_social_media,2017,142,56,87,285,50.2
+indicator,pct_estab_social_media,2019,178,32,75,285,37.5
+indicator,pct_estab_social_media,2021,168,55,62,285,41.1
+indicator,pct_estab_use_customer_service,2010,0,0,285,285,100.0
+indicator,pct_estab_use_customer_service,2013,0,0,285,285,100.0
+indicator,pct_estab_use_customer_service,2015,0,0,285,285,100.0
+indicator,pct_estab_use_customer_service,2017,0,0,285,285,100.0
+indicator,pct_estab_use_customer_service,2019,178,32,75,285,37.5
+indicator,pct_estab_use_customer_service,2021,168,55,62,285,41.1
+indicator,pct_estab_use_email,2010,0,0,285,285,100.0
+indicator,pct_estab_use_email,2013,0,0,285,285,100.0
+indicator,pct_estab_use_email,2015,0,0,285,285,100.0
+indicator,pct_estab_use_email,2017,142,56,87,285,50.2
+indicator,pct_estab_use_email,2019,178,32,75,285,37.5
+indicator,pct_estab_use_email,2021,168,55,62,285,41.1
+indicator,pct_estab_use_finance_accounting,2010,199,1,85,285,30.2
+indicator,pct_estab_use_finance_accounting,2013,149,48,88,285,47.7
+indicator,pct_estab_use_finance_accounting,2015,156,56,73,285,45.3
+indicator,pct_estab_use_finance_accounting,2017,142,56,87,285,50.2
+indicator,pct_estab_use_finance_accounting,2019,178,32,75,285,37.5
+indicator,pct_estab_use_finance_accounting,2021,168,55,62,285,41.1
+indicator,pct_estab_use_gov_forms_download,2010,199,1,85,285,30.2
+indicator,pct_estab_use_gov_forms_download,2013,149,48,88,285,47.7
+indicator,pct_estab_use_gov_forms_download,2015,156,56,73,285,45.3
+indicator,pct_estab_use_gov_forms_download,2017,142,56,87,285,50.2
+indicator,pct_estab_use_gov_forms_download,2019,178,32,75,285,37.5
+indicator,pct_estab_use_gov_forms_download,2021,168,55,62,285,41.1
+indicator,pct_estab_use_gov_forms_submit,2010,199,1,85,285,30.2
+indicator,pct_estab_use_gov_forms_submit,2013,149,48,88,285,47.7
+indicator,pct_estab_use_gov_forms_submit,2015,156,56,73,285,45.3
+indicator,pct_estab_use_gov_forms_submit,2017,142,56,87,285,50.2
+indicator,pct_estab_use_gov_forms_submit,2019,178,32,75,285,37.5
+indicator,pct_estab_use_gov_forms_submit,2021,168,55,62,285,41.1
+indicator,pct_estab_use_gov_info,2010,199,1,85,285,30.2
+indicator,pct_estab_use_gov_info,2013,149,48,88,285,47.7
+indicator,pct_estab_use_gov_info,2015,156,56,73,285,45.3
+indicator,pct_estab_use_gov_info,2017,142,56,87,285,50.2
+indicator,pct_estab_use_gov_info,2019,178,32,75,285,37.5
+indicator,pct_estab_use_gov_info,2021,168,55,62,285,41.1
+indicator,pct_estab_use_gov_payments,2010,199,1,85,285,30.2
+indicator,pct_estab_use_gov_payments,2013,149,48,88,285,47.7
+indicator,pct_estab_use_gov_payments,2015,156,56,73,285,45.3
+indicator,pct_estab_use_gov_payments,2017,142,56,87,285,50.2
+indicator,pct_estab_use_gov_payments,2019,178,32,75,285,37.5
+indicator,pct_estab_use_gov_payments,2021,168,55,62,285,41.1
+indicator,pct_estab_use_im_bulletin,2010,0,0,285,285,100.0
+indicator,pct_estab_use_im_bulletin,2013,0,0,285,285,100.0
+indicator,pct_estab_use_im_bulletin,2015,0,0,285,285,100.0
+indicator,pct_estab_use_im_bulletin,2017,0,0,285,285,100.0
+indicator,pct_estab_use_im_bulletin,2019,178,32,75,285,37.5
+indicator,pct_estab_use_im_bulletin,2021,168,55,62,285,41.1
+indicator,pct_estab_use_info_from_orgs,2010,199,1,85,285,30.2
+indicator,pct_estab_use_info_from_orgs,2013,149,48,88,285,47.7
+indicator,pct_estab_use_info_from_orgs,2015,156,56,73,285,45.3
+indicator,pct_estab_use_info_from_orgs,2017,142,56,87,285,50.2
+indicator,pct_estab_use_info_from_orgs,2019,178,32,75,285,37.5
+indicator,pct_estab_use_info_from_orgs,2021,168,55,62,285,41.1
+indicator,pct_estab_use_info_sharing_external,2010,199,1,85,285,30.2
+indicator,pct_estab_use_info_sharing_external,2013,149,48,88,285,47.7
+indicator,pct_estab_use_info_sharing_external,2015,156,56,73,285,45.3
+indicator,pct_estab_use_info_sharing_external,2017,142,56,87,285,50.2
+indicator,pct_estab_use_info_sharing_external,2019,178,32,75,285,37.5
+indicator,pct_estab_use_info_sharing_external,2021,168,55,62,285,41.1
+indicator,pct_estab_use_info_sharing_internal,2010,199,1,85,285,30.2
+indicator,pct_estab_use_info_sharing_internal,2013,149,48,88,285,47.7
+indicator,pct_estab_use_info_sharing_internal,2015,156,56,73,285,45.3
+indicator,pct_estab_use_info_sharing_internal,2017,142,56,87,285,50.2
+indicator,pct_estab_use_info_sharing_internal,2019,178,32,75,285,37.5
+indicator,pct_estab_use_info_sharing_internal,2021,168,55,62,285,41.1
+indicator,pct_estab_use_internet_banking,2010,0,0,285,285,100.0
+indicator,pct_estab_use_internet_banking,2013,0,0,285,285,100.0
+indicator,pct_estab_use_internet_banking,2015,0,0,285,285,100.0
+indicator,pct_estab_use_internet_banking,2017,0,0,285,285,100.0
+indicator,pct_estab_use_internet_banking,2019,178,32,75,285,37.5
+indicator,pct_estab_use_internet_banking,2021,168,55,62,285,41.1
+indicator,pct_estab_use_online_delivery,2010,0,0,285,285,100.0
+indicator,pct_estab_use_online_delivery,2013,0,0,285,285,100.0
+indicator,pct_estab_use_online_delivery,2015,0,0,285,285,100.0
+indicator,pct_estab_use_online_delivery,2017,0,0,285,285,100.0
+indicator,pct_estab_use_online_delivery,2019,178,32,75,285,37.5
+indicator,pct_estab_use_online_delivery,2021,168,55,62,285,41.1
+indicator,pct_estab_use_recruitment,2010,199,1,85,285,30.2
+indicator,pct_estab_use_recruitment,2013,149,48,88,285,47.7
+indicator,pct_estab_use_recruitment,2015,156,56,73,285,45.3
+indicator,pct_estab_use_recruitment,2017,142,56,87,285,50.2
+indicator,pct_estab_use_recruitment,2019,178,32,75,285,37.5
+indicator,pct_estab_use_recruitment,2021,168,55,62,285,41.1
+indicator,pct_estab_use_staff_training,2010,199,1,85,285,30.2
+indicator,pct_estab_use_staff_training,2013,149,48,88,285,47.7
+indicator,pct_estab_use_staff_training,2015,156,56,73,285,45.3
+indicator,pct_estab_use_staff_training,2017,142,56,87,285,50.2
+indicator,pct_estab_use_staff_training,2019,178,32,75,285,37.5
+indicator,pct_estab_use_staff_training,2021,168,55,62,285,41.1
+indicator,pct_estab_use_voip_video,2010,0,0,285,285,100.0
+indicator,pct_estab_use_voip_video,2013,0,0,285,285,100.0
+indicator,pct_estab_use_voip_video,2015,0,0,285,285,100.0
+indicator,pct_estab_use_voip_video,2017,0,0,285,285,100.0
+indicator,pct_estab_use_voip_video,2019,178,32,75,285,37.5
+indicator,pct_estab_use_voip_video,2021,168,55,62,285,41.1
+indicator,pct_estab_wan,2010,199,1,85,285,30.2
+indicator,pct_estab_wan,2013,149,49,87,285,47.7
+indicator,pct_estab_wan,2015,156,56,73,285,45.3
+indicator,pct_estab_wan,2017,142,56,87,285,50.2
+indicator,pct_estab_wan,2019,178,32,75,285,37.5
+indicator,pct_estab_wan,2021,168,55,62,285,41.1
+indicator,pct_estab_web_presence,2010,199,1,85,285,30.2
+indicator,pct_estab_web_presence,2013,149,49,87,285,47.7
+indicator,pct_estab_web_presence,2015,156,56,73,285,45.3
+indicator,pct_estab_web_presence,2017,142,56,87,285,50.2
+indicator,pct_estab_web_presence,2019,178,32,75,285,37.5
+indicator,pct_estab_web_presence,2021,168,55,62,285,41.1
+indicator,pct_estab_wired_lan,2010,199,1,85,285,30.2
+indicator,pct_estab_wired_lan,2013,149,49,87,285,47.7
+indicator,pct_estab_wired_lan,2015,156,56,73,285,45.3
+indicator,pct_estab_wired_lan,2017,142,56,87,285,50.2
+indicator,pct_estab_wired_lan,2019,178,32,75,285,37.5
+indicator,pct_estab_wired_lan,2021,168,55,62,285,41.1
+indicator,pct_estab_wireless_lan,2010,199,1,85,285,30.2
+indicator,pct_estab_wireless_lan,2013,149,49,87,285,47.7
+indicator,pct_estab_wireless_lan,2015,156,56,73,285,45.3
+indicator,pct_estab_wireless_lan,2017,142,56,87,285,50.2
+indicator,pct_estab_wireless_lan,2019,178,32,75,285,37.5
+indicator,pct_estab_wireless_lan,2021,168,55,62,285,41.1
+region,Autonomous Region in Muslim Mindanao (ARMM),2010,168,0,297,465,63.9
+region,Autonomous Region in Muslim Mindanao (ARMM),2013,24,120,321,465,94.8
+region,Autonomous Region in Muslim Mindanao (ARMM),2015,96,48,321,465,79.4
+region,Autonomous Region in Muslim Mindanao (ARMM),2017,104,52,309,465,77.6
+region,Autonomous Region in Muslim Mindanao (ARMM),2019,155,62,248,465,66.7
+region,Autonomous Region in Muslim Mindanao (ARMM),2021,124,155,186,465,73.3
+region,Cordillera Administrative Region (CAR),2010,264,0,201,465,43.2
+region,Cordillera Administrative Region (CAR),2013,216,48,201,465,53.5
+region,Cordillera Administrative Region (CAR),2015,216,48,201,465,53.5
+region,Cordillera Administrative Region (CAR),2017,104,182,179,465,77.6
+region,Cordillera Administrative Region (CAR),2019,279,124,62,465,40.0
+region,Cordillera Administrative Region (CAR),2021,279,124,62,465,40.0
+region,MIMAROPA Region,2010,216,0,249,465,53.5
+region,MIMAROPA Region,2013,120,120,225,465,74.2
+region,MIMAROPA Region,2015,120,96,249,465,74.2
+region,MIMAROPA Region,2017,104,104,257,465,77.6
+region,MIMAROPA Region,2019,279,62,124,465,40.0
+region,MIMAROPA Region,2021,186,93,186,465,60.0
+region,National Capital Region (NCR),2010,336,0,129,465,27.7
+region,National Capital Region (NCR),2013,336,0,129,465,27.7
+region,National Capital Region (NCR),2015,336,0,129,465,27.7
+region,National Capital Region (NCR),2017,364,0,101,465,21.7
+region,National Capital Region (NCR),2019,434,0,31,465,6.7
+region,National Capital Region (NCR),2021,403,62,0,465,13.3
+region,Negros Island Region,2010,0,0,465,465,100.0
+region,Negros Island Region,2013,0,0,465,465,100.0
+region,Negros Island Region,2015,216,72,177,465,53.5
+region,Negros Island Region,2017,0,0,465,465,100.0
+region,Negros Island Region,2019,0,0,465,465,100.0
+region,Negros Island Region,2021,0,0,465,465,100.0
+region,Philippines,2010,336,0,129,465,27.7
+region,Philippines,2013,336,0,129,465,27.7
+region,Philippines,2015,336,0,129,465,27.7
+region,Philippines,2017,364,0,101,465,21.7
+region,Philippines,2019,434,0,31,465,6.7
+region,Philippines,2021,465,0,0,465,0.0
+region,Region I (Ilocos Region),2010,216,0,249,465,53.5
+region,Region I (Ilocos Region),2013,144,144,177,465,69.0
+region,Region I (Ilocos Region),2015,168,96,201,465,63.9
+region,Region I (Ilocos Region),2017,156,130,179,465,66.5
+region,Region I (Ilocos Region),2019,310,62,93,465,33.3
+region,Region I (Ilocos Region),2021,248,124,93,465,46.7
+region,Region II (Cagayan Valley),2010,240,0,225,465,48.4
+region,Region II (Cagayan Valley),2013,96,120,249,465,79.4
+region,Region II (Cagayan Valley),2015,72,168,225,465,84.5
+region,Region II (Cagayan Valley),2017,78,156,231,465,83.2
+region,Region II (Cagayan Valley),2019,217,124,124,465,53.3
+region,Region II (Cagayan Valley),2021,248,93,124,465,46.7
+region,Region III (Central Luzon),2010,312,0,153,465,32.9
+region,Region III (Central Luzon),2013,312,0,153,465,32.9
+region,Region III (Central Luzon),2015,312,0,153,465,32.9
+region,Region III (Central Luzon),2017,338,0,127,465,27.3
+region,Region III (Central Luzon),2019,403,0,62,465,13.3
+region,Region III (Central Luzon),2021,372,62,31,465,20.0
+region,Region IV-A (CALABARZON),2010,312,24,129,465,32.9
+region,Region IV-A (CALABARZON),2013,264,48,153,465,43.2
+region,Region IV-A (CALABARZON),2015,264,48,153,465,43.2
+region,Region IV-A (CALABARZON),2017,286,52,127,465,38.5
+region,Region IV-A (CALABARZON),2019,403,0,62,465,13.3
+region,Region IV-A (CALABARZON),2021,310,124,31,465,33.3
+region,Region IX (Zamboanga Peninsula),2010,168,0,297,465,63.9
+region,Region IX (Zamboanga Peninsula),2013,120,96,249,465,74.2
+region,Region IX (Zamboanga Peninsula),2015,192,0,273,465,58.7
+region,Region IX (Zamboanga Peninsula),2017,208,0,257,465,55.3
+region,Region IX (Zamboanga Peninsula),2019,217,124,124,465,53.3
+region,Region IX (Zamboanga Peninsula),2021,248,93,124,465,46.7
+region,Region V (Bicol Region),2010,264,0,201,465,43.2
+region,Region V (Bicol Region),2013,96,168,201,465,79.4
+region,Region V (Bicol Region),2015,96,168,201,465,79.4
+region,Region V (Bicol Region),2017,104,182,179,465,77.6
+region,Region V (Bicol Region),2019,248,124,93,465,46.7
+region,Region V (Bicol Region),2021,248,155,62,465,46.7
+region,Region VI (Western Visayas),2010,288,0,177,465,38.1
+region,Region VI (Western Visayas),2013,264,0,201,465,43.2
+region,Region VI (Western Visayas),2015,240,48,177,465,48.4
+region,Region VI (Western Visayas),2017,260,52,153,465,44.1
+region,Region VI (Western Visayas),2019,310,62,93,465,33.3
+region,Region VI (Western Visayas),2021,310,62,93,465,33.3
+region,Region VII (Central Visayas),2010,336,0,129,465,27.7
+region,Region VII (Central Visayas),2013,312,0,153,465,32.9
+region,Region VII (Central Visayas),2015,288,48,129,465,38.1
+region,Region VII (Central Visayas),2017,312,52,101,465,32.9
+region,Region VII (Central Visayas),2019,403,0,62,465,13.3
+region,Region VII (Central Visayas),2021,341,124,0,465,26.7
+region,Region VIII (Eastern Visayas),2010,264,0,201,465,43.2
+region,Region VIII (Eastern Visayas),2013,144,86,235,465,69.0
+region,Region VIII (Eastern Visayas),2015,96,192,177,465,79.4
+region,Region VIII (Eastern Visayas),2017,130,182,153,465,72.0
+region,Region VIII (Eastern Visayas),2019,279,62,124,465,40.0
+region,Region VIII (Eastern Visayas),2021,279,124,62,465,40.0
+region,Region X (Northern Mindanao),2010,288,0,177,465,38.1
+region,Region X (Northern Mindanao),2013,264,0,201,465,43.2
+region,Region X (Northern Mindanao),2015,216,48,201,465,53.5
+region,Region X (Northern Mindanao),2017,208,104,153,465,55.3
+region,Region X (Northern Mindanao),2019,310,62,93,465,33.3
+region,Region X (Northern Mindanao),2021,310,62,93,465,33.3
+region,Region XI (Davao Region),2010,312,0,153,465,32.9
+region,Region XI (Davao Region),2013,240,48,177,465,48.4
+region,Region XI (Davao Region),2015,192,96,177,465,58.7
+region,Region XI (Davao Region),2017,260,52,153,465,44.1
+region,Region XI (Davao Region),2019,310,62,93,465,33.3
+region,Region XI (Davao Region),2021,341,62,62,465,26.7
+region,Region XII (SOCCSKSARGEN),2010,264,0,201,465,43.2
+region,Region XII (SOCCSKSARGEN),2013,192,48,225,465,58.7
+region,Region XII (SOCCSKSARGEN),2015,192,48,225,465,58.7
+region,Region XII (SOCCSKSARGEN),2017,208,52,205,465,55.3
+region,Region XII (SOCCSKSARGEN),2019,310,0,155,465,33.3
+region,Region XII (SOCCSKSARGEN),2021,248,124,93,465,46.7
+region,Region XIII (Caraga),2010,192,0,273,465,58.7
+region,Region XIII (Caraga),2013,96,120,249,465,79.4
+region,Region XIII (Caraga),2015,96,120,249,465,79.4
+region,Region XIII (Caraga),2017,104,104,257,465,77.6
+region,Region XIII (Caraga),2019,217,62,186,465,53.3
+region,Region XIII (Caraga),2021,248,62,155,465,46.7
+industry,"Computer programming, consultancy & related activities",2010,336,0,253,589,43.0
+industry,"Computer programming, consultancy & related activities",2013,168,144,277,589,71.5
+industry,"Computer programming, consultancy & related activities",2015,168,168,253,589,71.5
+industry,"Computer programming, consultancy & related activities",2017,130,182,277,589,77.9
+industry,"Computer programming, consultancy & related activities",2019,217,310,62,589,63.2
+industry,"Computer programming, consultancy & related activities",2021,310,217,62,589,47.4
+industry,Content and media sector,2010,432,0,157,589,26.7
+industry,Content and media sector,2013,408,24,157,589,30.7
+industry,Content and media sector,2015,432,24,133,589,26.7
+industry,Content and media sector,2017,442,26,121,589,25.0
+industry,Content and media sector,2019,558,0,31,589,5.3
+industry,Content and media sector,2021,558,0,31,589,5.3
+industry,"Data processing, hosting & related activities; web portals",2010,312,0,277,589,47.0
+industry,"Data processing, hosting & related activities; web portals",2013,96,144,349,589,83.7
+industry,"Data processing, hosting & related activities; web portals",2015,72,216,301,589,87.8
+industry,"Data processing, hosting & related activities; web portals",2017,78,182,329,589,86.8
+industry,"Data processing, hosting & related activities; web portals",2019,155,248,186,589,73.7
+industry,"Data processing, hosting & related activities; web portals",2021,93,248,248,589,84.2
+industry,ICT manufacturing industries,2010,168,0,421,589,71.5
+industry,ICT manufacturing industries,2013,144,0,445,589,75.6
+industry,ICT manufacturing industries,2015,144,0,445,589,75.6
+industry,ICT manufacturing industries,2017,130,26,433,589,77.9
+industry,ICT manufacturing industries,2019,186,0,403,589,68.4
+industry,ICT manufacturing industries,2021,155,155,279,589,73.7
+industry,ICT service industries,2010,432,0,157,589,26.7
+industry,ICT service industries,2013,288,144,157,589,51.1
+industry,ICT service industries,2015,360,96,133,589,38.9
+industry,ICT service industries,2017,312,156,121,589,47.0
+industry,ICT service industries,2019,558,0,31,589,5.3
+industry,ICT service industries,2021,496,62,31,589,15.8
+industry,ICT trade industries,2010,264,0,325,589,55.2
+industry,ICT trade industries,2013,216,120,253,589,63.3
+industry,ICT trade industries,2015,264,96,229,589,55.2
+industry,ICT trade industries,2017,234,130,225,589,60.3
+industry,ICT trade industries,2019,527,0,62,589,10.5
+industry,ICT trade industries,2021,341,217,31,589,42.1
+industry,Information and Communication Technology-Enabled Services,2010,0,0,589,589,100.0
+industry,Information and Communication Technology-Enabled Services,2013,0,0,589,589,100.0
+industry,Information and Communication Technology-Enabled Services,2015,0,0,589,589,100.0
+industry,Information and Communication Technology-Enabled Services,2017,0,0,589,589,100.0
+industry,Information and Communication Technology-Enabled Services,2019,0,0,589,589,100.0
+industry,Information and Communication Technology-Enabled Services,2021,465,93,31,589,21.1
+industry,Information and communication technology sector,2010,432,0,157,589,26.7
+industry,Information and communication technology sector,2013,408,24,157,589,30.7
+industry,Information and communication technology sector,2015,456,0,133,589,22.6
+industry,Information and communication technology sector,2017,468,0,121,589,20.5
+industry,Information and communication technology sector,2019,558,0,31,589,5.3
+industry,Information and communication technology sector,2021,558,0,31,589,5.3
+industry,Information economy,2010,432,0,157,589,26.7
+industry,Information economy,2013,432,0,157,589,26.7
+industry,Information economy,2015,456,0,133,589,22.6
+industry,Information economy,2017,468,0,121,589,20.5
+industry,Information economy,2019,558,0,31,589,5.3
+industry,Information economy,2021,558,0,31,589,5.3
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2010,336,0,253,589,43.0
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2013,264,96,229,589,55.2
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2015,216,168,205,589,63.3
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2017,260,130,199,589,55.9
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2019,372,124,93,589,36.8
+industry,"Motion picture, video & TV programme production, sound recording & music publishing activities",2021,62,186,341,589,89.5
+industry,Programming & broadcasting activities,2010,432,0,157,589,26.7
+industry,Programming & broadcasting activities,2013,384,48,157,589,34.8
+industry,Programming & broadcasting activities,2015,384,72,133,589,34.8
+industry,Programming & broadcasting activities,2017,390,78,121,589,33.8
+industry,Programming & broadcasting activities,2019,558,0,31,589,5.3
+industry,Programming & broadcasting activities,2021,434,124,31,589,26.3
+industry,Publishing activities,2010,312,0,277,589,47.0
+industry,Publishing activities,2013,216,86,287,589,63.3
+industry,Publishing activities,2015,168,168,253,589,71.5
+industry,Publishing activities,2017,208,130,251,589,64.7
+industry,Publishing activities,2019,279,124,186,589,52.6
+industry,Publishing activities,2021,186,217,186,589,68.4
+industry,Repair of computers & communications equipment,2010,384,0,205,589,34.8
+industry,Repair of computers & communications equipment,2013,216,192,181,589,63.3
+industry,Repair of computers & communications equipment,2015,216,216,157,589,63.3
+industry,Repair of computers & communications equipment,2017,208,234,147,589,64.7
+industry,Repair of computers & communications equipment,2019,403,155,31,589,31.6
+industry,Repair of computers & communications equipment,2021,465,62,62,589,21.1
+industry,Software publishing,2010,72,24,493,589,87.8
+industry,Software publishing,2013,48,0,541,589,91.9
+industry,Software publishing,2015,48,24,517,589,91.9
+industry,Software publishing,2017,52,26,511,589,91.2
+industry,Software publishing,2019,62,0,527,589,89.5
+industry,Software publishing,2021,31,62,496,589,94.7
+industry,Telecommunication services,2010,432,0,157,589,26.7
+industry,Telecommunication services,2013,288,144,157,589,51.1
+industry,Telecommunication services,2015,360,96,133,589,38.9
+industry,Telecommunication services,2017,312,156,121,589,47.0
+industry,Telecommunication services,2019,527,31,31,589,10.5
+industry,Telecommunication services,2021,496,62,31,589,15.8

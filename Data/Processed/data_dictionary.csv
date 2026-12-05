@@ -1,0 +1,46 @@
+column,type,description,unit,source
+source_line,int,Line number of the record in data/raw/psa_dataset.csv (traceability),,
+year,int,"Survey year (2010, 2013, 2015, 2017, 2019, 2021)",year,suffix of original column names
+region,text,Geolocation label with leading '..' removed,,Geolocation
+region_short,text,Short region name for charts (documented mapping in script),,derived
+geo_level,text,'national' (Philippines total) or 'region',,derived
+is_national_total,bool,True for the 'Philippines' rows,,derived
+industry,text,Industry label with leading dots removed,,Industry Description
+industry_level,int,"Hierarchy depth from dot prefix (0 = top, 3 = deepest)",,derived from dot prefix
+industry_parent,text,Parent industry in the file's hierarchy (blank for top level),,derived from row order + dot prefix
+is_leaf_industry,bool,True if the industry has no sub-industries (safe to sum without double counting),,derived
+data_status,text,'value' | 'suppressed' (source 's') | 'not_available' (source '..'); taken from Number of establishments cell,,derived
+number_of_establishments,Int64,Number of establishments,count,Number of establishments <year>
+pct_estab_computers_comm_equipment,float,% of establishments with computers and communication equipment,% of establishments,Establishments with computers and communication equipment <year>
+pct_estab_internet_access,float,% of establishments with internet access,% of establishments,Establishments with internet access <year>
+number_of_employees,Int64,Number of employees,count,Number of employees <year>
+pct_emp_using_computer,float,% of employees using a computer routinely at work,% of employees,Employees using computer routinely at work <year>
+pct_emp_using_computer_internet,float,% of employees using a computer with internet connection routinely at work,% of employees,Employees using computer with internet connection routinely at work <year>
+pct_estab_web_presence,float,% of establishments with web presence,% of establishments,Establishments with web presence <year>
+pct_estab_intranet,float,% of establishments with intranet,% of establishments,Establishments with intranet <year>
+pct_estab_extranet,float,% of establishments with extranet,% of establishments,Establishments with extranet <year>
+pct_estab_wired_lan,float,% of establishments with wired LAN,% of establishments,Establishments with wired local area network <year>
+pct_estab_wireless_lan,float,% of establishments with wireless LAN,% of establishments,Establishments with wireless local area network <year>
+pct_estab_wan,float,% of establishments with WAN,% of establishments,Establishments with wide area network <year>
+pct_estab_ecommerce_internet,float,% of establishments with e-commerce via the internet,% of establishments,Establishments with e-commerce via the internet <year>
+pct_estab_mobile_transactions,float,% of establishments with business transactions via cellular phone/smartphone,% of establishments,Establishments with business transaction via cellular mobile phone/ smartphone <year>
+pct_estab_use_internet_banking,float,% of establishments that used the internet for internet banking,% of establishments,Establishments which used the internet for internet banking <year>
+pct_estab_use_finance_accounting,float,"% of establishments that used the internet for finance, accounting and auditing",% of establishments,Establishments which used the internet for finance accounting and auditing <year>
+pct_estab_use_recruitment,float,% of establishments that used the internet for recruitment,% of establishments,Establishments which used the internet for internal or external recruitment <year>
+pct_estab_use_staff_training,float,% of establishments that used the internet for staff training,% of establishments,Establishments which used the internet for staff training <year>
+pct_estab_use_info_sharing_internal,float,% of establishments that used the internet for sharing information within the establishment,% of establishments,Establishments which used the internet for sharing or distribution of information within the establishment <year>
+pct_estab_use_info_sharing_external,float,% of establishments that used the internet for sharing information with other organizations,% of establishments,Establishments which used the internet for sharing or distribution of information with other organizations <year>
+pct_estab_use_email,float,% of establishments that used the internet for email,% of establishments,Establishments which used the internet for sending or receiving emails <year>
+pct_estab_use_info_from_orgs,float,% of establishments that used the internet to obtain information from other organizations,% of establishments,Establishments which used the internet for obtaining information from other organizations <year>
+pct_estab_use_customer_service,float,% of establishments that used the internet for customer services,% of establishments,Establishments which used the internet for providing customer services <year>
+pct_estab_use_online_delivery,float,% of establishments that used the internet for delivering products online,% of establishments,Establishments which used the internet for delivering products online <year>
+pct_estab_use_voip_video,float,% of establishments that used the internet for VoIP or videoconferencing,% of establishments,Establishments which used the internet for telephoning over the internet/ VoIP or videoconferencing <year>
+pct_estab_use_im_bulletin,float,% of establishments that used the internet for instant messaging / bulletin boards,% of establishments,"Establishments which used the internet for instant messaging, bulletin boards <year>"
+pct_estab_use_gov_info,float,% of establishments that used the internet to obtain information from government,% of establishments,Establishments which used the internet for obtaining information from government organizations <year>
+pct_estab_use_gov_forms_download,float,% of establishments that used the internet to download/request government forms,% of establishments,Establishments which used the internet for downloading or requesting government forms <year>
+pct_estab_use_gov_forms_submit,float,% of establishments that used the internet to complete/send government forms,% of establishments,Establishments which used the internet for completing forms on-line or sending completed forms <year>
+pct_estab_use_gov_payments,float,% of establishments that used the internet for online payments to government,% of establishments,Establishments which used the internet for making on-line payments to government corporations <year>
+pct_estab_social_media,float,% of establishments with a social media account,% of establishments,Establishments with Social Media Account <year>
+dq_flags,text,Semicolon-separated data-quality flags (informational; no record was removed or altered),,derived
+geo_raw,text,"Original Geolocation label, unchanged",,Geolocation
+industry_raw,text,"Original Industry Description label, unchanged",,Industry Description

@@ -1,0 +1,12 @@
+# Libraries for the Philippine Business Digital Adoption Analysis.
+# Tested with Python 3.12 on Linux using pandas 3.0.6, numpy 2.5.4, matplotlib 3.11.2 and seaborn 0.13.2
+# (the src/ modules were also run on pandas 3.0.5). The lower bounds below are the tested
+# major lines; older versions were not tested. pandas 3 needs Python 3.11 or newer.
+#
+# sql/run_sql.py uses only the Python standard library (sqlite3).
+# To open the notebooks you also need Jupyter:  pip install jupyterlab   (not tested here)
+
+pandas>=3.0.5,<4
+numpy>=2.0,<3
+matplotlib>=3.9,<4
+seaborn>=0.13,<0.14

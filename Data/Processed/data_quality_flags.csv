@@ -1,0 +1,258 @@
+source_line,year,region,industry,number_of_establishments,pct_estab_computers_comm_equipment,pct_estab_internet_access,pct_emp_using_computer,pct_emp_using_computer_internet,dq_flags
+4,2019,Philippines,Information economy,5542,99.8,97.6,64.6,59.3,region_sum_mismatch
+8,2019,Philippines,ICT service industries,3547,99.8,98.0,81.7,81.2,hierarchy_sum_mismatch
+9,2015,Philippines,Software publishing,9,100.0,100.0,95.9,87.0,small_base_lt10
+9,2017,Philippines,Software publishing,5,100.0,100.0,99.8,99.8,small_base_lt10
+9,2019,Philippines,Software publishing,4,100.0,100.0,100.0,100.0,small_base_lt10
+9,2021,Philippines,Software publishing,9,100.0,100.0,100.0,100.0,small_base_lt10
+24,2015,National Capital Region (NCR),Software publishing,8,100.0,100.0,95.2,84.9,small_base_lt10
+24,2017,National Capital Region (NCR),Software publishing,4,100.0,100.0,99.7,99.7,small_base_lt10
+24,2019,National Capital Region (NCR),Software publishing,4,100.0,100.0,100.0,100.0,small_base_lt10
+29,2019,National Capital Region (NCR),Content and media sector,354,100.0,98.6,87.7,86.2,hierarchy_sum_mismatch
+36,2010,Cordillera Administrative Region (CAR),ICT manufacturing industries,2,100.0,100.0,73.3,47.9,small_base_lt10
+36,2013,Cordillera Administrative Region (CAR),ICT manufacturing industries,3,100.0,100.0,95.2,95.2,small_base_lt10
+36,2015,Cordillera Administrative Region (CAR),ICT manufacturing industries,3,100.0,100.0,33.7,32.7,small_base_lt10
+36,2019,Cordillera Administrative Region (CAR),ICT manufacturing industries,4,100.0,100.0,50.1,50.1,small_base_lt10
+37,2019,Cordillera Administrative Region (CAR),ICT trade industries,6,100.0,66.7,35.1,35.1,small_base_lt10
+40,2010,Cordillera Administrative Region (CAR),Telecommunication services,9,88.9,88.9,29.3,23.2,small_base_lt10
+41,2010,Cordillera Administrative Region (CAR),"Computer programming, consultancy & related activities",1,100.0,100.0,94.7,94.7,small_base_lt10
+41,2013,Cordillera Administrative Region (CAR),"Computer programming, consultancy & related activities",3,100.0,100.0,65.1,65.1,small_base_lt10
+41,2015,Cordillera Administrative Region (CAR),"Computer programming, consultancy & related activities",3,100.0,100.0,88.9,88.9,small_base_lt10
+41,2021,Cordillera Administrative Region (CAR),"Computer programming, consultancy & related activities",8,100.0,100.0,73.5,73.5,small_base_lt10
+43,2010,Cordillera Administrative Region (CAR),Repair of computers & communications equipment,2,50.0,50.0,64.3,64.3,small_base_lt10
+45,2010,Cordillera Administrative Region (CAR),Publishing activities,2,100.0,100.0,43.1,31.0,small_base_lt10
+45,2021,Cordillera Administrative Region (CAR),Publishing activities,4,100.0,100.0,39.2,36.5,small_base_lt10
+46,2010,Cordillera Administrative Region (CAR),"Motion picture, video & TV programme production, sound recording & music publishing activities",1,100.0,100.0,100.0,100.0,small_base_lt10
+49,2021,Region I (Ilocos Region),Information economy,109,100.0,99.1,76.8,76.8,hierarchy_sum_mismatch
+52,2015,Region I (Ilocos Region),ICT trade industries,3,100.0,100.0,48.0,48.0,small_base_lt10
+52,2019,Region I (Ilocos Region),ICT trade industries,9,100.0,100.0,61.9,61.9,small_base_lt10
+57,2010,Region I (Ilocos Region),"Data processing, hosting & related activities; web portals",1,100.0,100.0,71.4,71.4,small_base_lt10
+58,2010,Region I (Ilocos Region),Repair of computers & communications equipment,5,80.0,80.0,80.0,70.0,small_base_lt10
+60,2013,Region I (Ilocos Region),Publishing activities,4,100.0,100.0,100.0,100.0,small_base_lt10
+60,2017,Region I (Ilocos Region),Publishing activities,3,100.0,100.0,100.0,100.0,small_base_lt10
+60,2019,Region I (Ilocos Region),Publishing activities,4,100.0,100.0,35.1,27.0,small_base_lt10
+61,2010,Region I (Ilocos Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,75.0,50.0,18.9,10.8,small_base_lt10
+61,2013,Region I (Ilocos Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",6,100.0,83.3,37.7,22.6,small_base_lt10
+61,2017,Region I (Ilocos Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",5,100.0,100.0,47.5,47.5,small_base_lt10
+61,2019,Region I (Ilocos Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",5,100.0,80.0,72.0,68.8,small_base_lt10
+67,2019,Region II (Cagayan Valley),ICT trade industries,9,100.0,100.0,68.6,68.6,small_base_lt10
+71,2021,Region II (Cagayan Valley),"Computer programming, consultancy & related activities",3,100.0,100.0,100.0,100.0,small_base_lt10
+72,2010,Region II (Cagayan Valley),"Data processing, hosting & related activities; web portals",1,100.0,100.0,100.0,100.0,small_base_lt10
+73,2010,Region II (Cagayan Valley),Repair of computers & communications equipment,3,66.7,66.7,62.5,62.5,small_base_lt10
+75,2010,Region II (Cagayan Valley),Publishing activities,1,100.0,100.0,100.0,100.0,small_base_lt10
+76,2010,Region II (Cagayan Valley),"Motion picture, video & TV programme production, sound recording & music publishing activities",1,0.0,0.0,0.0,0.0,small_base_lt10
+77,2010,Region II (Cagayan Valley),Programming & broadcasting activities,8,87.5,75.0,47.9,46.6,small_base_lt10
+82,2010,Region III (Central Luzon),ICT trade industries,5,100.0,100.0,81.0,71.4,small_base_lt10
+82,2013,Region III (Central Luzon),ICT trade industries,9,100.0,100.0,48.0,48.0,small_base_lt10
+87,2010,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",6,100.0,100.0,96.5,88.9,small_base_lt10
+87,2013,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",5,100.0,100.0,94.7,92.1,small_base_lt10
+87,2015,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",3,100.0,100.0,83.6,33.4,small_base_lt10
+87,2017,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",5,100.0,100.0,99.8,79.1,small_base_lt10
+87,2019,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",5,100.0,100.0,96.5,96.5,small_base_lt10
+87,2021,Region III (Central Luzon),"Data processing, hosting & related activities; web portals",5,100.0,100.0,98.2,97.9,small_base_lt10
+88,2010,Region III (Central Luzon),Repair of computers & communications equipment,5,80.0,20.0,20.6,8.8,small_base_lt10
+89,2019,Region III (Central Luzon),Content and media sector,44,100.0,100.0,46.9,45.8,hierarchy_sum_mismatch
+90,2010,Region III (Central Luzon),Publishing activities,2,100.0,100.0,37.0,26.1,small_base_lt10
+90,2013,Region III (Central Luzon),Publishing activities,5,100.0,100.0,40.7,22.0,small_base_lt10
+90,2015,Region III (Central Luzon),Publishing activities,4,100.0,100.0,37.3,32.2,small_base_lt10
+90,2017,Region III (Central Luzon),Publishing activities,4,100.0,100.0,72.7,69.1,small_base_lt10
+90,2019,Region III (Central Luzon),Publishing activities,5,100.0,100.0,40.4,40.4,small_base_lt10
+92,2010,Region III (Central Luzon),Programming & broadcasting activities,7,100.0,100.0,35.4,31.5,small_base_lt10
+94,2021,Region IV-A (CALABARZON),Information economy,440,100.0,99.6,40.1,32.4,hierarchy_sum_mismatch
+101,2010,Region IV-A (CALABARZON),"Computer programming, consultancy & related activities",7,100.0,100.0,96.0,95.2,small_base_lt10
+101,2015,Region IV-A (CALABARZON),"Computer programming, consultancy & related activities",7,100.0,100.0,97.1,88.6,small_base_lt10
+102,2010,Region IV-A (CALABARZON),"Data processing, hosting & related activities; web portals",1,100.0,100.0,100.0,4.3,small_base_lt10
+102,2019,Region IV-A (CALABARZON),"Data processing, hosting & related activities; web portals",3,100.0,100.0,100.0,100.0,small_base_lt10
+104,2019,Region IV-A (CALABARZON),Content and media sector,51,100.0,100.0,75.0,73.6,hierarchy_sum_mismatch
+105,2010,Region IV-A (CALABARZON),Publishing activities,8,87.5,62.5,37.0,20.4,small_base_lt10
+105,2015,Region IV-A (CALABARZON),Publishing activities,7,100.0,100.0,36.0,29.2,small_base_lt10
+105,2017,Region IV-A (CALABARZON),Publishing activities,9,100.0,100.0,76.9,76.0,small_base_lt10
+107,2015,Region IV-A (CALABARZON),Programming & broadcasting activities,9,100.0,100.0,63.4,62.0,small_base_lt10
+109,2021,MIMAROPA Region,Information economy,48,100.0,100.0,50.2,40.7,hierarchy_sum_mismatch
+112,2019,MIMAROPA Region,ICT trade industries,7,100.0,57.1,44.4,44.4,small_base_lt10
+116,2010,MIMAROPA Region,"Computer programming, consultancy & related activities",1,100.0,100.0,100.0,100.0,small_base_lt10
+117,2010,MIMAROPA Region,"Data processing, hosting & related activities; web portals",1,100.0,100.0,33.3,33.3,small_base_lt10
+118,2010,MIMAROPA Region,Repair of computers & communications equipment,1,100.0,0.0,50.0,0.0,small_base_lt10
+118,2019,MIMAROPA Region,Repair of computers & communications equipment,6,100.0,83.3,42.9,39.3,small_base_lt10
+119,2010,MIMAROPA Region,Content and media sector,4,100.0,100.0,53.3,46.7,small_base_lt10
+119,2013,MIMAROPA Region,Content and media sector,7,100.0,85.7,90.0,67.1,small_base_lt10
+119,2015,MIMAROPA Region,Content and media sector,7,100.0,100.0,64.2,64.2,small_base_lt10
+119,2017,MIMAROPA Region,Content and media sector,8,100.0,100.0,85.1,85.1,small_base_lt10
+121,2019,MIMAROPA Region,"Motion picture, video & TV programme production, sound recording & music publishing activities",3,100.0,100.0,100.0,100.0,small_base_lt10
+122,2010,MIMAROPA Region,Programming & broadcasting activities,4,100.0,100.0,53.3,46.7,small_base_lt10
+123,2021,MIMAROPA Region,Information and Communication Technology-Enabled Services,5,100.0,100.0,95.9,95.9,small_base_lt10
+124,2019,Region V (Bicol Region),Information economy,204,100.0,96.6,82.0,80.2,hierarchy_sum_mismatch
+127,2010,Region V (Bicol Region),ICT trade industries,1,100.0,100.0,50.0,50.0,small_base_lt10
+127,2019,Region V (Bicol Region),ICT trade industries,8,100.0,87.5,44.4,44.4,small_base_lt10
+127,2021,Region V (Bicol Region),ICT trade industries,8,87.5,87.5,38.5,38.5,small_base_lt10
+131,2010,Region V (Bicol Region),"Computer programming, consultancy & related activities",1,100.0,100.0,100.0,33.3,small_base_lt10
+132,2010,Region V (Bicol Region),"Data processing, hosting & related activities; web portals",1,100.0,100.0,73.3,36.6,small_base_lt10
+133,2010,Region V (Bicol Region),Repair of computers & communications equipment,3,100.0,66.7,54.5,27.3,small_base_lt10
+136,2010,Region V (Bicol Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,46.4,16.1,small_base_lt10
+139,2015,Region VI (Western Visayas),Information economy,106,98.1,95.3,47.2,42.2,negros_region_split_2015
+139,2021,Region VI (Western Visayas),Information economy,153,100.0,99.4,62.0,57.9,hierarchy_sum_mismatch
+140,2015,Region VI (Western Visayas),Information and communication technology sector,79,97.5,93.7,47.2,41.1,negros_region_split_2015
+141,2015,Region VI (Western Visayas),ICT manufacturing industries,,,,,,negros_region_split_2015
+142,2010,Region VI (Western Visayas),ICT trade industries,5,80.0,80.0,25.0,25.0,small_base_lt10
+142,2013,Region VI (Western Visayas),ICT trade industries,7,85.7,85.7,45.7,45.7,small_base_lt10
+142,2015,Region VI (Western Visayas),ICT trade industries,3,33.3,33.3,62.5,62.5,small_base_lt10;negros_region_split_2015
+143,2015,Region VI (Western Visayas),ICT service industries,76,100.0,96.1,47.0,40.9,negros_region_split_2015
+144,2015,Region VI (Western Visayas),Software publishing,,,,,,negros_region_split_2015
+145,2015,Region VI (Western Visayas),Telecommunication services,61,100.0,96.7,49.9,43.4,negros_region_split_2015
+146,2010,Region VI (Western Visayas),"Computer programming, consultancy & related activities",2,100.0,100.0,92.3,92.3,small_base_lt10
+146,2013,Region VI (Western Visayas),"Computer programming, consultancy & related activities",3,100.0,100.0,95.2,95.2,small_base_lt10
+146,2015,Region VI (Western Visayas),"Computer programming, consultancy & related activities",,,,,,negros_region_split_2015
+147,2010,Region VI (Western Visayas),"Data processing, hosting & related activities; web portals",2,50.0,50.0,25.0,25.0,small_base_lt10
+147,2015,Region VI (Western Visayas),"Data processing, hosting & related activities; web portals",,,,,,negros_region_split_2015
+148,2010,Region VI (Western Visayas),Repair of computers & communications equipment,5,100.0,80.0,27.7,23.1,small_base_lt10
+148,2015,Region VI (Western Visayas),Repair of computers & communications equipment,10,100.0,90.0,38.8,36.5,negros_region_split_2015
+149,2015,Region VI (Western Visayas),Content and media sector,27,100.0,100.0,47.2,44.9,negros_region_split_2015
+150,2010,Region VI (Western Visayas),Publishing activities,4,100.0,100.0,50.0,50.0,small_base_lt10
+150,2013,Region VI (Western Visayas),Publishing activities,8,100.0,100.0,37.0,36.4,small_base_lt10
+150,2015,Region VI (Western Visayas),Publishing activities,4,100.0,100.0,41.5,41.5,small_base_lt10;negros_region_split_2015
+150,2017,Region VI (Western Visayas),Publishing activities,9,100.0,100.0,41.8,39.3,small_base_lt10
+150,2021,Region VI (Western Visayas),Publishing activities,7,100.0,100.0,77.8,76.5,small_base_lt10
+151,2010,Region VI (Western Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,75.0,31.6,26.3,small_base_lt10
+151,2013,Region VI (Western Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",7,100.0,100.0,39.5,25.6,small_base_lt10
+151,2015,Region VI (Western Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,10.5,8.4,small_base_lt10;negros_region_split_2015
+151,2017,Region VI (Western Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",6,100.0,100.0,66.0,64.1,small_base_lt10
+152,2015,Region VI (Western Visayas),Programming & broadcasting activities,19,100.0,100.0,60.1,56.6,negros_region_split_2015
+153,2015,Region VI (Western Visayas),Information and Communication Technology-Enabled Services,,,,,,negros_region_split_2015
+154,2015,Region VII (Central Visayas),Information economy,302,98.3,97.7,31.4,24.0,negros_region_split_2015
+154,2019,Region VII (Central Visayas),Information economy,537,100.0,97.6,53.2,46.0,hierarchy_sum_mismatch
+155,2015,Region VII (Central Visayas),Information and communication technology sector,248,98.0,98.0,28.2,20.5,negros_region_split_2015
+156,2015,Region VII (Central Visayas),ICT manufacturing industries,17,100.0,100.0,13.0,4.3,negros_region_split_2015
+157,2015,Region VII (Central Visayas),ICT trade industries,21,95.2,95.2,55.0,53.0,negros_region_split_2015
+158,2015,Region VII (Central Visayas),ICT service industries,210,98.1,98.1,90.8,87.1,negros_region_split_2015
+159,2010,Region VII (Central Visayas),Software publishing,3,100.0,100.0,100.0,100.0,small_base_lt10
+159,2015,Region VII (Central Visayas),Software publishing,,,,,,negros_region_split_2015
+160,2015,Region VII (Central Visayas),Telecommunication services,98,99.0,99.0,52.0,51.6,negros_region_split_2015
+161,2015,Region VII (Central Visayas),"Computer programming, consultancy & related activities",66,100.0,100.0,97.4,97.3,negros_region_split_2015
+162,2010,Region VII (Central Visayas),"Data processing, hosting & related activities; web portals",7,100.0,100.0,98.8,20.3,small_base_lt10
+162,2015,Region VII (Central Visayas),"Data processing, hosting & related activities; web portals",,,,,,negros_region_split_2015
+163,2010,Region VII (Central Visayas),Repair of computers & communications equipment,9,88.9,88.9,98.3,97.4,small_base_lt10
+163,2015,Region VII (Central Visayas),Repair of computers & communications equipment,35,91.4,91.4,92.0,70.2,negros_region_split_2015
+164,2015,Region VII (Central Visayas),Content and media sector,54,100.0,96.3,80.1,77.4,negros_region_split_2015
+165,2010,Region VII (Central Visayas),Publishing activities,7,100.0,85.7,92.7,71.7,small_base_lt10
+165,2015,Region VII (Central Visayas),Publishing activities,12,100.0,100.0,89.4,87.1,negros_region_split_2015
+166,2010,Region VII (Central Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",6,100.0,83.3,33.7,12.7,small_base_lt10
+166,2015,Region VII (Central Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",11,100.0,81.8,40.9,33.9,negros_region_split_2015
+167,2015,Region VII (Central Visayas),Programming & broadcasting activities,31,100.0,100.0,57.8,54.7,negros_region_split_2015
+168,2015,Region VII (Central Visayas),Information and Communication Technology-Enabled Services,,,,,,negros_region_split_2015
+172,2010,Region VIII (Eastern Visayas),ICT trade industries,1,100.0,100.0,30.0,20.0,small_base_lt10
+172,2019,Region VIII (Eastern Visayas),ICT trade industries,7,100.0,85.7,63.2,63.2,small_base_lt10
+176,2010,Region VIII (Eastern Visayas),"Computer programming, consultancy & related activities",1,100.0,0.0,75.0,0.0,small_base_lt10
+177,2010,Region VIII (Eastern Visayas),"Data processing, hosting & related activities; web portals",1,100.0,100.0,98.0,98.0,small_base_lt10
+178,2010,Region VIII (Eastern Visayas),Repair of computers & communications equipment,3,66.7,66.7,40.0,40.0,small_base_lt10
+178,2019,Region VIII (Eastern Visayas),Repair of computers & communications equipment,9,100.0,77.8,49.6,44.3,small_base_lt10
+180,2021,Region VIII (Eastern Visayas),Publishing activities,3,100.0,100.0,66.7,66.7,small_base_lt10
+181,2010,Region VIII (Eastern Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",2,100.0,50.0,50.0,33.3,small_base_lt10
+181,2019,Region VIII (Eastern Visayas),"Motion picture, video & TV programme production, sound recording & music publishing activities",3,100.0,100.0,85.7,85.7,small_base_lt10
+182,2010,Region VIII (Eastern Visayas),Programming & broadcasting activities,9,88.9,88.9,48.4,45.9,small_base_lt10
+190,2010,Region IX (Zamboanga Peninsula),Telecommunication services,9,100.0,88.9,34.0,28.9,small_base_lt10
+191,2010,Region IX (Zamboanga Peninsula),"Computer programming, consultancy & related activities",1,100.0,100.0,90.9,90.9,small_base_lt10
+191,2021,Region IX (Zamboanga Peninsula),"Computer programming, consultancy & related activities",5,100.0,100.0,80.0,80.0,small_base_lt10
+193,2015,Region IX (Zamboanga Peninsula),Repair of computers & communications equipment,8,87.5,75.0,72.7,65.9,small_base_lt10
+193,2017,Region IX (Zamboanga Peninsula),Repair of computers & communications equipment,6,100.0,83.3,56.1,53.7,small_base_lt10
+196,2013,Region IX (Zamboanga Peninsula),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,60.0,20.0,small_base_lt10
+196,2015,Region IX (Zamboanga Peninsula),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,25.0,25.0,small_base_lt10
+196,2017,Region IX (Zamboanga Peninsula),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,100.0,100.0,small_base_lt10
+202,2010,Region X (Northern Mindanao),ICT trade industries,4,100.0,100.0,71.4,64.3,small_base_lt10
+202,2013,Region X (Northern Mindanao),ICT trade industries,6,100.0,100.0,92.4,92.4,small_base_lt10
+202,2015,Region X (Northern Mindanao),ICT trade industries,5,100.0,100.0,72.3,72.3,small_base_lt10
+202,2017,Region X (Northern Mindanao),ICT trade industries,3,100.0,100.0,78.9,78.9,small_base_lt10
+202,2021,Region X (Northern Mindanao),ICT trade industries,6,100.0,100.0,46.8,42.6,small_base_lt10
+206,2010,Region X (Northern Mindanao),"Computer programming, consultancy & related activities",1,100.0,100.0,100.0,100.0,small_base_lt10
+206,2013,Region X (Northern Mindanao),"Computer programming, consultancy & related activities",5,100.0,100.0,89.7,89.7,small_base_lt10
+206,2015,Region X (Northern Mindanao),"Computer programming, consultancy & related activities",6,100.0,100.0,90.5,90.5,small_base_lt10
+206,2021,Region X (Northern Mindanao),"Computer programming, consultancy & related activities",9,100.0,100.0,88.4,86.4,small_base_lt10
+207,2010,Region X (Northern Mindanao),"Data processing, hosting & related activities; web portals",2,100.0,100.0,40.0,25.0,small_base_lt10
+208,2010,Region X (Northern Mindanao),Repair of computers & communications equipment,4,100.0,50.0,43.8,12.5,small_base_lt10
+208,2017,Region X (Northern Mindanao),Repair of computers & communications equipment,8,100.0,87.5,81.4,41.9,small_base_lt10
+210,2010,Region X (Northern Mindanao),Publishing activities,2,100.0,100.0,71.1,71.1,small_base_lt10
+210,2013,Region X (Northern Mindanao),Publishing activities,4,100.0,100.0,62.8,62.8,small_base_lt10
+210,2019,Region X (Northern Mindanao),Publishing activities,3,100.0,100.0,100.0,100.0,small_base_lt10
+211,2010,Region X (Northern Mindanao),"Motion picture, video & TV programme production, sound recording & music publishing activities",5,100.0,60.0,8.5,6.0,small_base_lt10
+211,2013,Region X (Northern Mindanao),"Motion picture, video & TV programme production, sound recording & music publishing activities",3,100.0,100.0,23.3,15.0,small_base_lt10
+211,2019,Region X (Northern Mindanao),"Motion picture, video & TV programme production, sound recording & music publishing activities",6,100.0,100.0,50.0,50.0,small_base_lt10
+216,2010,Region XI (Davao Region),ICT manufacturing industries,1,100.0,100.0,100.0,100.0,small_base_lt10
+217,2010,Region XI (Davao Region),ICT trade industries,8,87.5,87.5,35.2,31.4,small_base_lt10
+218,2019,Region XI (Davao Region),ICT service industries,122,100.0,100.0,105.9,105.9,pct_over_100
+220,2019,Region XI (Davao Region),Telecommunication services,82,100.0,100.0,107.6,107.6,pct_over_100
+221,2010,Region XI (Davao Region),"Computer programming, consultancy & related activities",6,100.0,100.0,96.0,86.0,small_base_lt10
+221,2019,Region XI (Davao Region),"Computer programming, consultancy & related activities",23,100.0,100.0,111.5,111.5,pct_over_100
+222,2010,Region XI (Davao Region),"Data processing, hosting & related activities; web portals",1,100.0,100.0,100.0,100.0,small_base_lt10
+222,2021,Region XI (Davao Region),"Data processing, hosting & related activities; web portals",3,100.0,100.0,100.0,100.0,small_base_lt10
+223,2010,Region XI (Davao Region),Repair of computers & communications equipment,1,100.0,100.0,100.0,100.0,small_base_lt10
+224,2019,Region XI (Davao Region),Content and media sector,42,100.0,100.0,83.3,80.8,hierarchy_sum_mismatch
+225,2010,Region XI (Davao Region),Publishing activities,4,100.0,100.0,82.1,73.8,small_base_lt10
+225,2013,Region XI (Davao Region),Publishing activities,6,100.0,100.0,51.5,51.5,small_base_lt10
+225,2017,Region XI (Davao Region),Publishing activities,9,100.0,100.0,92.8,92.8,small_base_lt10
+225,2019,Region XI (Davao Region),Publishing activities,9,100.0,100.0,100.5,100.5,pct_over_100;small_base_lt10
+225,2021,Region XI (Davao Region),Publishing activities,8,100.0,100.0,86.7,81.1,small_base_lt10
+226,2010,Region XI (Davao Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",2,0.0,0.0,0.0,0.0,small_base_lt10
+226,2013,Region XI (Davao Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",3,100.0,100.0,72.5,47.5,small_base_lt10
+226,2017,Region XI (Davao Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,70.5,70.5,small_base_lt10
+226,2019,Region XI (Davao Region),"Motion picture, video & TV programme production, sound recording & music publishing activities",3,100.0,100.0,56.7,42.2,small_base_lt10
+229,2019,Region XII (SOCCSKSARGEN),Information economy,162,100.0,95.7,73.3,63.8,hierarchy_sum_mismatch
+232,2010,Region XII (SOCCSKSARGEN),ICT trade industries,3,66.7,66.7,17.1,17.1,small_base_lt10
+232,2013,Region XII (SOCCSKSARGEN),ICT trade industries,5,60.0,60.0,63.9,63.9,small_base_lt10
+232,2015,Region XII (SOCCSKSARGEN),ICT trade industries,5,80.0,80.0,28.4,26.3,small_base_lt10
+232,2017,Region XII (SOCCSKSARGEN),ICT trade industries,8,87.5,87.5,94.7,59.6,small_base_lt10
+236,2010,Region XII (SOCCSKSARGEN),"Computer programming, consultancy & related activities",1,100.0,100.0,92.7,24.4,small_base_lt10
+236,2019,Region XII (SOCCSKSARGEN),"Computer programming, consultancy & related activities",8,100.0,100.0,96.0,96.0,small_base_lt10
+236,2021,Region XII (SOCCSKSARGEN),"Computer programming, consultancy & related activities",8,100.0,100.0,84.1,84.1,small_base_lt10
+238,2010,Region XII (SOCCSKSARGEN),Repair of computers & communications equipment,1,100.0,100.0,0.0,0.0,small_base_lt10
+238,2019,Region XII (SOCCSKSARGEN),Repair of computers & communications equipment,6,100.0,83.3,54.2,54.2,small_base_lt10
+240,2010,Region XII (SOCCSKSARGEN),Publishing activities,2,100.0,100.0,100.0,75.0,small_base_lt10
+241,2010,Region XII (SOCCSKSARGEN),"Motion picture, video & TV programme production, sound recording & music publishing activities",1,0.0,0.0,0.0,0.0,small_base_lt10
+241,2013,Region XII (SOCCSKSARGEN),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,45.9,45.9,small_base_lt10
+241,2015,Region XII (SOCCSKSARGEN),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,60.7,39.3,small_base_lt10
+241,2017,Region XII (SOCCSKSARGEN),"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,100.0,60.0,60.0,small_base_lt10
+241,2019,Region XII (SOCCSKSARGEN),"Motion picture, video & TV programme production, sound recording & music publishing activities",6,100.0,100.0,39.0,28.8,small_base_lt10
+243,2021,Region XII (SOCCSKSARGEN),Information and Communication Technology-Enabled Services,8,100.0,87.5,98.6,98.2,small_base_lt10
+244,2021,Region XIII (Caraga),Information economy,60,100.0,98.3,65.0,61.2,hierarchy_sum_mismatch
+247,2019,Region XIII (Caraga),ICT trade industries,6,100.0,100.0,40.6,37.1,small_base_lt10
+247,2021,Region XIII (Caraga),ICT trade industries,4,100.0,100.0,100.0,83.3,small_base_lt10
+253,2010,Region XIII (Caraga),Repair of computers & communications equipment,1,100.0,0.0,33.3,0.0,small_base_lt10
+255,2010,Region XIII (Caraga),Publishing activities,1,100.0,100.0,33.3,33.3,small_base_lt10
+257,2010,Region XIII (Caraga),Programming & broadcasting activities,9,100.0,100.0,70.6,63.5,small_base_lt10
+258,2021,Region XIII (Caraga),Information and Communication Technology-Enabled Services,4,100.0,100.0,39.3,37.7,small_base_lt10
+259,2010,Autonomous Region in Muslim Mindanao (ARMM),Information economy,7,100.0,71.4,67.2,37.7,small_base_lt10
+259,2013,Autonomous Region in Muslim Mindanao (ARMM),Information economy,6,100.0,83.3,53.1,30.6,small_base_lt10
+259,2015,Autonomous Region in Muslim Mindanao (ARMM),Information economy,6,100.0,100.0,66.7,63.0,small_base_lt10
+259,2017,Autonomous Region in Muslim Mindanao (ARMM),Information economy,6,100.0,83.3,66.0,62.3,small_base_lt10
+260,2010,Autonomous Region in Muslim Mindanao (ARMM),Information and communication technology sector,2,100.0,100.0,66.7,66.7,small_base_lt10
+260,2015,Autonomous Region in Muslim Mindanao (ARMM),Information and communication technology sector,4,100.0,100.0,53.8,48.7,small_base_lt10
+260,2017,Autonomous Region in Muslim Mindanao (ARMM),Information and communication technology sector,4,100.0,75.0,53.8,48.7,small_base_lt10
+260,2019,Autonomous Region in Muslim Mindanao (ARMM),Information and communication technology sector,6,100.0,50.0,15.0,15.0,small_base_lt10
+260,2021,Autonomous Region in Muslim Mindanao (ARMM),Information and communication technology sector,6,100.0,83.3,47.8,44.8,small_base_lt10
+263,2010,Autonomous Region in Muslim Mindanao (ARMM),ICT service industries,2,100.0,100.0,66.7,66.7,small_base_lt10
+263,2015,Autonomous Region in Muslim Mindanao (ARMM),ICT service industries,4,100.0,100.0,53.8,48.7,small_base_lt10
+263,2017,Autonomous Region in Muslim Mindanao (ARMM),ICT service industries,4,100.0,75.0,53.8,48.7,small_base_lt10
+263,2019,Autonomous Region in Muslim Mindanao (ARMM),ICT service industries,6,100.0,50.0,15.0,15.0,small_base_lt10
+265,2010,Autonomous Region in Muslim Mindanao (ARMM),Telecommunication services,2,100.0,100.0,66.7,66.7,small_base_lt10
+265,2015,Autonomous Region in Muslim Mindanao (ARMM),Telecommunication services,4,100.0,100.0,53.8,48.7,small_base_lt10
+265,2017,Autonomous Region in Muslim Mindanao (ARMM),Telecommunication services,4,100.0,75.0,53.8,48.7,small_base_lt10
+269,2010,Autonomous Region in Muslim Mindanao (ARMM),Content and media sector,5,100.0,60.0,67.4,28.3,small_base_lt10
+269,2019,Autonomous Region in Muslim Mindanao (ARMM),Content and media sector,4,100.0,100.0,81.0,76.2,small_base_lt10
+269,2021,Autonomous Region in Muslim Mindanao (ARMM),Content and media sector,5,100.0,100.0,95.8,95.8,small_base_lt10
+270,2010,Autonomous Region in Muslim Mindanao (ARMM),Publishing activities,1,100.0,0.0,80.0,0.0,small_base_lt10
+272,2010,Autonomous Region in Muslim Mindanao (ARMM),Programming & broadcasting activities,4,100.0,75.0,65.9,31.7,small_base_lt10
+272,2019,Autonomous Region in Muslim Mindanao (ARMM),Programming & broadcasting activities,4,100.0,100.0,81.0,76.2,small_base_lt10
+272,2021,Autonomous Region in Muslim Mindanao (ARMM),Programming & broadcasting activities,5,100.0,100.0,95.8,95.8,small_base_lt10
+274,2015,Negros Island Region,Information economy,94,97.9,93.6,89.7,88.3,negros_region_split_2015
+275,2015,Negros Island Region,Information and communication technology sector,59,96.6,91.5,92.0,91.2,negros_region_split_2015
+276,2015,Negros Island Region,ICT manufacturing industries,,,,,,negros_region_split_2015
+277,2015,Negros Island Region,ICT trade industries,4,100.0,100.0,35.7,35.7,small_base_lt10;negros_region_split_2015
+278,2015,Negros Island Region,ICT service industries,55,96.4,90.9,94.8,93.9,negros_region_split_2015
+279,2015,Negros Island Region,Software publishing,,,,,,negros_region_split_2015
+280,2015,Negros Island Region,Telecommunication services,41,95.1,92.7,47.2,38.9,negros_region_split_2015
+281,2015,Negros Island Region,"Computer programming, consultancy & related activities",,,,,,negros_region_split_2015
+282,2015,Negros Island Region,"Data processing, hosting & related activities; web portals",,,,,,negros_region_split_2015
+283,2015,Negros Island Region,Repair of computers & communications equipment,,,,,,negros_region_split_2015
+284,2015,Negros Island Region,Content and media sector,35,100.0,97.1,66.0,59.6,negros_region_split_2015
+285,2015,Negros Island Region,Publishing activities,6,100.0,100.0,82.8,78.1,small_base_lt10;negros_region_split_2015
+286,2015,Negros Island Region,"Motion picture, video & TV programme production, sound recording & music publishing activities",4,100.0,75.0,53.7,43.9,small_base_lt10;negros_region_split_2015
+287,2015,Negros Island Region,Programming & broadcasting activities,25,100.0,100.0,63.7,57.4,negros_region_split_2015
+288,2015,Negros Island Region,Information and Communication Technology-Enabled Services,,,,,,negros_region_split_2015
