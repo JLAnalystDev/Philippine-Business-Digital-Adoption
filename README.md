@@ -169,7 +169,7 @@ philippine-business-digital-adoption/
 
 ## Dashboard preview
 
-Open [`dashboard/index.html`](dashboard/index.html) in a browser. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
+Open [`dashboard/index.html`](https://jlanalystdev.github.io/Philippine-Business-Digital-Adoption/dashboard/) in a browser. It works offline and has five tabs: Overview, Regions, Industries, Gaps, and Context & limits, with a choice of measure and year on the regional and industry views.
 
 ![Dashboard overview](Visualizations/Charts/preview_overview.png)
 
